@@ -1,0 +1,112 @@
+.community-hero {
+
+    height: 90vh;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 0 8%;
+
+    background:
+linear-gradient(
+rgba(0,0,0,.45),
+rgba(0,0,0,.45)
+),
+url("../assets/Images/community/community-banner.png");
+
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+
+}
+
+.overlay {
+
+    max-width: 900px;
+
+}
+
+.overlay span {
+
+    color: #C89B3C;
+
+    letter-spacing: 3px;
+
+    font-weight: 600;
+
+    font-size: 15px;
+
+}
+
+.overlay h1 {
+
+    font-size: 68px;
+
+    color: white;
+
+    margin: 25px 0;
+
+    line-height: 1.15;
+
+}
+
+.overlay p {
+
+    color: #f3f3f3;
+
+    font-size: 18px;
+
+    line-height: 1.9;
+
+    margin-bottom: 35px;
+
+}
+
+.overlay button {
+
+    padding: 16px 42px;
+
+    background: #C89B3C;
+
+    border: none;
+
+    border-radius: 50px;
+
+    font-size: 16px;
+
+    color: white;
+
+    cursor: pointer;
+
+    transition: .35s;
+
+}
+
+.overlay button:hover {
+
+    background: #b8860b;
+
+    transform: translateY(-5px);
+
+}
+
+@media(max-width:768px) {
+
+    .overlay h1 {
+
+        font-size: 42px;
+
+    }
+
+    .overlay p {
+
+        font-size: 16px;
+
+    }
+
+}

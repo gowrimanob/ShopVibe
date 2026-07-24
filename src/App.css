@@ -1,0 +1,260 @@
+
+/* welcome banner (shown when a user is logged in, via localStorage) */
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;500;600&display=swap');
+
+.welcome-banner {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 2px;
+
+    overflow: hidden;
+
+    margin: -34px auto 0;
+
+    position: relative;
+
+    z-index: 5;
+
+    width: fit-content;
+
+    max-width: 92%;
+
+    padding: 18px 46px;
+
+    border-radius: 20px;
+
+    background: linear-gradient(150deg, #fffaf0 0%, #fdf1d6 60%, #fbe8bd 100%);
+
+    backdrop-filter: blur(10px);
+
+    box-shadow: 0 18px 40px -14px rgba(134, 51, 21, 0.35), inset 0 1px 0 rgba(255,255,255,.6);
+
+    border: 1px solid rgba(200, 155, 60, 0.4);
+
+    animation: welcomeFadeIn 0.7s cubic-bezier(.22,1,.36,1) both;
+
+}
+
+@keyframes welcomeFadeIn {
+
+    from { opacity: 0; transform: translateY(-10px) scale(.97); }
+
+    to { opacity: 1; transform: translateY(0) scale(1); }
+
+}
+
+.welcome-glow {
+
+    position: absolute;
+
+    top: -60%;
+
+    left: -25%;
+
+    width: 70px;
+
+    height: 260%;
+
+    background: rgba(255, 255, 255, .55);
+
+    transform: rotate(20deg);
+
+    animation: welcomeShine 3.6s ease-in-out infinite;
+
+}
+
+@keyframes welcomeShine {
+
+    0% { left: -25%; }
+
+    55% { left: 120%; }
+
+    100% { left: 120%; }
+
+}
+
+.welcome-line {
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 12.5px;
+
+    font-weight: 500;
+
+    letter-spacing: 3px;
+
+    text-transform: uppercase;
+
+    color: #a5730e;
+
+    opacity: .85;
+
+}
+
+.welcome-name {
+
+    font-family: 'Great Vibes', cursive;
+
+    font-size: 46px;
+
+    line-height: 1.15;
+
+    background: linear-gradient(100deg, #8a6420, #d9ad4d 35%, #8a6420 70%, #d9ad4d);
+
+    background-size: 250% auto;
+
+    -webkit-background-clip: text;
+
+    background-clip: text;
+
+    color: transparent;
+
+    animation: shimmerText 4s linear infinite;
+
+}
+
+@keyframes shimmerText {
+
+    0% { background-position: 0% 50%; }
+
+    100% { background-position: -250% 50%; }
+
+}
+
+@media (max-width: 600px) {
+
+    .welcome-banner {
+
+        margin-top: -20px;
+
+        padding: 14px 26px;
+
+    }
+
+    .welcome-name {
+
+        font-size: 34px;
+
+    }
+
+}
+
+/* moments section  */
+.moment-section {
+
+    padding: 35px 8%;
+
+    background: #fff;
+
+}
+
+.hero-bg{
+    width: 100%;
+    height: 500px;
+}
+
+.moments {
+
+    text-align: center;
+
+    font-family: serif;
+
+    font-size: 28px;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 35px;
+
+    color: #222;
+
+}
+
+
+
+
+.mainhomecontainer {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    align-items: center;
+
+}
+
+
+
+.moment-item {
+
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 15px;
+
+
+    padding: 15px 20px;
+
+
+    border-right: 1px solid #e5e0d8;
+
+
+}
+
+
+
+
+.moment-item:last-child {
+
+    border-right: none;
+
+}
+
+
+
+
+.emoji {
+
+
+    font-size: 30px;
+
+
+}
+
+
+
+
+.moment-item h3 {
+
+
+    font-family: serif;
+
+    font-size: 15px;
+
+    margin-bottom: 6px;
+
+    color: #222;
+
+
+}
+
+
+
+
+.moment-item p {
+
+
+    font-size: 12px;
+
+    color: #777;
+
+
+}

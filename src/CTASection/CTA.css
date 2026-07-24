@@ -1,0 +1,85 @@
+.cta{
+
+padding:90px 8%;
+
+background:linear-gradient(135deg,#202020,#303030);
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+}
+
+.cta-content{
+
+max-width:750px;
+
+}
+
+.cta-content span{
+
+color:#C89B3C;
+
+letter-spacing:3px;
+
+font-size:14px;
+
+font-weight:600;
+
+}
+
+.cta-content h2{
+
+font-size:50px;
+
+color:white;
+
+margin:20px 0;
+
+line-height:1.2;
+
+}
+
+.cta-content p{
+
+color:#d5d5d5;
+
+font-size:17px;
+
+line-height:1.8;
+
+margin-bottom:35px;
+
+}
+
+.cta-content button{
+
+padding:15px 40px;
+
+border:none;
+
+background:#C89B3C;
+
+color:white;
+
+border-radius:50px;
+
+cursor:pointer;
+
+font-size:16px;
+
+transition:.3s;
+
+}
+
+.cta-content button:hover{
+
+background:#b8860b;
+
+transform:translateY(-4px);
+
+}

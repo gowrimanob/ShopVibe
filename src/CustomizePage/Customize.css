@@ -1,0 +1,31 @@
+.customize-page{
+
+    width:100%;
+    overflow:hidden;
+    background:#fdf9f4;
+
+}
+
+section{
+
+    padding:90px 8%;
+
+}
+
+.section-title{
+
+    text-align:center;
+    font-size:42px;
+    color:#2d2d2d;
+    margin-bottom:18px;
+
+}
+
+.section-subtitle{
+
+    text-align:center;
+    color:#777;
+    max-width:700px;
+    margin:auto;
+
+}
